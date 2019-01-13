@@ -5,4 +5,5 @@ Hay que hacer especial hincapié en el DOMSanitizer para poder inyectar código6
 [https://github.com/carloseducacion/BlueBike/blob/master/Source/src/app/app.component.html](https://github.com/carloseducacion/BlueBike/blob/master/Source/src/app/app.component.html)
 
 Para más información sobre la cámara:
-[https://ionicframework.com/docs/native/camera/](https://ionicframework.com/docs/native/camera/)
+
+[https://beta.ionicframework.com/docs/native/camera/](https://beta.ionicframework.com/docs/native/camera/)
