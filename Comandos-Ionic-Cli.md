@@ -31,9 +31,16 @@ En caso de querer generar aplicación web:
 Es interesante este artículo para acceder a los componentes nativos desde el navegador:
 [https://blog.ionicframework.com/ionic-native-mocks/](https://blog.ionicframework.com/ionic-native-mocks/)
 ***
+
+Para personalizar icon y splash:
+[https://blog.ng-classroom.com/blog/tips/preparando-iconos-splashscreen/](https://blog.ng-classroom.com/blog/tips/preparando-iconos-splashscreen/)
+***
+
 Para generar documentación:
 
 `npm install typedoc --save-dev`
 
 `sudo typedoc --out dist/doc --mode file --ignoreCompilerErrors` o bien
 `sudo typedoc --out dist/doc --mode modules --ignoreCompilerErrors`
+
+***
