@@ -7,7 +7,8 @@ Se hace uso en la página:
 
 Para más información:
 
-[https://ionicframework.com/docs/native/qr-scanner/](https://ionicframework.com/docs/native/qr-scanner/)
-[https://ionicframework.com/docs/native/vibration/](https://ionicframework.com/docs/native/vibration/)
+[https://beta.ionicframework.com/docs/native/qr-scanner/](https://beta.ionicframework.com/docs/native/qr-scanner/)
 
-[https://ionicframework.com/docs/native/dialogs/](https://ionicframework.com/docs/native/dialogs/)
+[https://beta.ionicframework.com/docs/native/vibration/](https://beta.ionicframework.com/docs/native/vibration/)
+
+[https://beta.ionicframework.com/docs/native/dialogs/](https://beta.ionicframework.com/docs/native/dialogs/)
