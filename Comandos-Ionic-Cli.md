@@ -33,4 +33,4 @@ Para generar documentación:
 
 `npm install typedoc --save-dev`
 
-`typedoc --out dist/doc`
+`sudo typedoc --out dist/doc --mode modules --ignoreCompilerErrors`
