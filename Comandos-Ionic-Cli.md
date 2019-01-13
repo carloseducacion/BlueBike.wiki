@@ -28,6 +28,8 @@ En caso de querer generar aplicación web:
 
 `ionic cordova build browser`
 
+Es interesante este artículo para acceder a los componentes nativos desde el navegador:
+[https://blog.ionicframework.com/ionic-native-mocks/](https://blog.ionicframework.com/ionic-native-mocks/)
 ***
 Para generar documentación:
 
