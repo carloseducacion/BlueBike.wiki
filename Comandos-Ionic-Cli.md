@@ -31,6 +31,6 @@ En caso de querer generar aplicación web:
 ***
 Para generar documentación:
 
-`npm i -g typedoc`
+`npm install typedoc --save-dev`
 
 `typedoc --out dist/doc`
