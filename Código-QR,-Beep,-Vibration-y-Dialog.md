@@ -9,4 +9,5 @@ Para más información:
 
 [https://ionicframework.com/docs/native/qr-scanner/](https://ionicframework.com/docs/native/qr-scanner/)
 [https://ionicframework.com/docs/native/vibration/](https://ionicframework.com/docs/native/vibration/)
+
 [https://ionicframework.com/docs/native/dialogs/](https://ionicframework.com/docs/native/dialogs/)
